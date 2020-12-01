@@ -146,7 +146,7 @@ $ g++ -std=c++11 darknet2ncnn.cpp -o darknet2ncnn
 路径下生成了darknet2ncnn/文件夹即可。
 
 ## 1.模型转换
-* 利用darknet2ncnn即可生成 'yolov4-tiny-reflective.bin' 和 'yolov4-tiny-reflective.param' 两个文件：
+* 利用darknet2ncnn即可生成 [yolov4-tiny-reflective.bin](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/ncnn/yolov4-tiny-opt.bin) 和 [yolov4-tiny-reflective.param](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/ncnn/yolov4-tiny-opt.param) 两个文件：
 ```ini
 $ cd /ncnn/tools/darknet
 $ ./darknet2ncnn yolov4-tiny-reflective.cfg yolov4-tiny-reflective_best.weights yolov4-tiny-reflective.param yolov4-tiny-reflective.bin 0
