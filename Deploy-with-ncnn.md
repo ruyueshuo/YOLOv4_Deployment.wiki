@@ -139,7 +139,7 @@ In file included from /usr/include/c++/5/unordered_map:35:0,
                  from darknet2ncnn.cpp:26:
 /usr/include/c++/5/bits/c++0x_warning.h:32:2: error: #error This file requires compiler and library support for the ISO C++ 2011 standard. This support must be enabled with the -std=c++11 or -std=gnu++11 compiler options.
 
-# 这是由于编译的时候未开启 ISO C++ 2011 的支持选项，无法支持 ISO C++ 11 的有关语法，需要加上一行 -std=c++11：
+# 这是由于编译的时候未开启 ISO C++ 2011 的支持选项，无法支持 ISO C++ 11 的有关语法，需要加上参数 -std=c++11：
 
 $ g++ -std=c++11 darknet2ncnn.cpp -o darknet2ncnn
 ```
