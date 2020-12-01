@@ -116,8 +116,8 @@ JetPack 的配置参考[这里](https://developer.nvidia.com/embedded/jetpack),
     export CUDA_VER=10.2  //CUDA版本号
     make
     ```
-* 将之前生成的‘yolov4_1_3_416_416_static.engine’文件复制到‘/opt/nvidia/deepstream/deepstream-5.0/sources/yolov4_deepstream‘
-* 编辑 config_infer_primary_yoloV4.txt 和 deepstream_app_config_yoloV4.txt
+* 将之前生成的[yolov4_1_3_416_416_static.engine](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/Deepstream/yolov4_1_3_416_416_static.engine)文件复制到‘/opt/nvidia/deepstream/deepstream-5.0/sources/yolov4_deepstream‘
+* 编辑 [config_infer_primary_yoloV4.txt](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/Deepstream/config_infer_primary_yoloV4.txt) 和 [deepstream_app_config_yoloV4.txt](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/Deepstream/deepstream_app_config_yoloV4.txt)
 
     config_infer_primary_yoloV4.txt 中一些需要修改或关注的参数：
     
