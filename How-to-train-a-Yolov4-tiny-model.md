@@ -16,7 +16,7 @@
     ```sh
     cd darkent
     ```
-    * 在‘cfg/'路径下创建配置文件‘yolov4-tiny-reflective.cfg'，当然可以直接从'yolov4-tiny-custom.cfg'直接复制过来。
+    * 在‘cfg/'路径下创建配置文件[yolov4-tiny-reflective.cfg](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/cfg/yolov4-tiny-reflective.cfg)，当然可以直接从'yolov4-tiny-custom.cfg'直接复制过来。
     * 修改参数，classes = 2， filters=(classes + 5)x3 = 21，注意：每个[yolo]层里的classes及其前一个[convolutional]层里的filters参数都需要相应修改，注意是每一个！
         ```ini
         [convolutional]
@@ -26,7 +26,7 @@
         classes=2
         ```
     * 其他参数如batch，learning_rate等可以根据需要修改。
-* 准备数据文件，包含四个文件‘reflective.data','reflective.names','train-reflective.txt','valid-reflective.txt'.
+* 准备数据文件，包含四个文件[reflective.data](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/data/reflective.data),[reflective.names](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/data/reflective.names),[train-reflective.txt](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/data/train-reflective.txt),[valid-reflective.txt](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/data/valid-reflective.txt).
     * 进行训练集验证集数据划分，将划分好的文件 'train_reflective.txt' 和 'valid_reflective.txt' 放到 'data/' 文件夹下。
         ```sh
         python3 split_datasets(<imagePath> <savePath>)
@@ -63,7 +63,7 @@
     # yolov4-tiny:
     sudo ./darknet detector train ./data/reflective.data  ./cfg/yolov4-tiny-reflective.cfg ./pretrained/yolov4-tiny.conv.29 -map -gpus 0,1 -dont_show  
     ```
-* 在主目录下会生成'chart.png'，可以查看训练过程的loss和map变化，提前结束训练。
+* 在主目录下会生成[chart.png](https://github.com/ruyueshuo/YOLOv4_Deployment/blob/main/results/chart_yolov4-tiny-reflective.png)，可以查看训练过程的loss和map变化，提前结束训练。
 
 * 权重文件保存在'reflective/'文件夹下，测试结果最好的权重名为'yolov4-tiny-reflective_best.weights'，让我们来看看效果如何：
 
