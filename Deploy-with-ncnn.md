@@ -182,5 +182,5 @@ NCNN detection time 26.31ms
 * 如果想要修改显示的label，或者保存推理结果等，可以修改'../ncnn/examples/yolov4.cpp'中的相关设置。
 
 ## 3.结果
-
+[视频链接](https://www.bilibili.com/video/BV1xZ4y1G7MF/)
 
